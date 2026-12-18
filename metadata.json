@@ -1,0 +1,6 @@
+{
+  "name": "Anuradhapura — The First Great Capital of Sri Lanka",
+  "description": "A cinematic digital museum and heritage tourism showcase dedicated to the ancient sacred city of Anuradhapura, Sri Lanka — exploring its kingdoms, kings, stupas, monasteries, hydraulic engineering, and living culture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
